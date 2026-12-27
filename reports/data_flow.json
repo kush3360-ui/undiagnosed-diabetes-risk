@@ -1,0 +1,139 @@
+{
+ "flow": {
+  "2007-2008": {
+   "adults_20plus": 5935,
+   "never_told": 5167,
+   "with_both_blood_tests": 2022,
+   "undiagnosed_diabetes": 137
+  },
+  "2009-2010": {
+   "adults_20plus": 6218,
+   "never_told": 5442,
+   "with_both_blood_tests": 2259,
+   "undiagnosed_diabetes": 128
+  },
+  "2011-2012": {
+   "adults_20plus": 5560,
+   "never_told": 4811,
+   "with_both_blood_tests": 1969,
+   "undiagnosed_diabetes": 122
+  },
+  "2013-2014": {
+   "adults_20plus": 5769,
+   "never_told": 5001,
+   "with_both_blood_tests": 2075,
+   "undiagnosed_diabetes": 112
+  },
+  "2015-2016": {
+   "adults_20plus": 5719,
+   "never_told": 4806,
+   "with_both_blood_tests": 1861,
+   "undiagnosed_diabetes": 125
+  },
+  "2017-2020": {
+   "adults_20plus": 9232,
+   "never_told": 7699,
+   "with_both_blood_tests": 3088,
+   "undiagnosed_diabetes": 201
+  },
+  "2021-2023": {
+   "adults_20plus": 7809,
+   "never_told": 6622,
+   "with_both_blood_tests": 2485,
+   "undiagnosed_diabetes": 136
+  }
+ },
+ "missing_share": {
+  "2007-2008": {
+   "age": 0.0,
+   "male": 0.0,
+   "gestational": 0.001,
+   "family_history": 0.0227,
+   "hypertension": 0.001,
+   "active": 0.0,
+   "bmi": 0.0401,
+   "high_cholesterol": 0.0406,
+   "ever_smoked": 0.0015,
+   "sleep_hours": 0.0005,
+   "general_health": 0.0005
+  },
+  "2009-2010": {
+   "age": 0.0,
+   "male": 0.0,
+   "gestational": 0.0004,
+   "family_history": 0.0186,
+   "hypertension": 0.0018,
+   "active": 0.0,
+   "bmi": 0.0367,
+   "high_cholesterol": 0.0243,
+   "ever_smoked": 0.0,
+   "sleep_hours": 0.0004,
+   "general_health": 0.0
+  },
+  "2011-2012": {
+   "age": 0.0,
+   "male": 0.0,
+   "gestational": 0.0005,
+   "family_history": 0.0137,
+   "hypertension": 0.002,
+   "active": 0.0,
+   "bmi": 0.0289,
+   "high_cholesterol": 0.0036,
+   "ever_smoked": 0.0015,
+   "sleep_hours": 0.001,
+   "general_health": 0.0005
+  },
+  "2013-2014": {
+   "age": 0.0,
+   "male": 0.0,
+   "gestational": 0.0005,
+   "family_history": 0.0202,
+   "hypertension": 0.0005,
+   "active": 0.0,
+   "bmi": 0.0178,
+   "high_cholesterol": 0.0053,
+   "ever_smoked": 0.0005,
+   "sleep_hours": 0.0,
+   "general_health": 0.0005
+  },
+  "2015-2016": {
+   "age": 0.0,
+   "male": 0.0,
+   "gestational": 0.0021,
+   "family_history": 0.0177,
+   "hypertension": 0.0016,
+   "active": 0.0,
+   "bmi": 0.0403,
+   "high_cholesterol": 0.0038,
+   "ever_smoked": 0.0021,
+   "sleep_hours": 0.0048,
+   "general_health": 0.0005
+  },
+  "2017-2020": {
+   "age": 0.0,
+   "male": 0.0,
+   "gestational": 0.0003,
+   "family_history": 0.0139,
+   "hypertension": 0.0016,
+   "active": 0.0,
+   "bmi": 0.034,
+   "high_cholesterol": 0.0062,
+   "ever_smoked": 0.0003,
+   "sleep_hours": 0.0078,
+   "general_health": 0.001
+  },
+  "2021-2023": {
+   "age": 0.0,
+   "male": 0.0,
+   "gestational": 0.5686,
+   "family_history": 1.0,
+   "hypertension": 0.0004,
+   "active": 0.0048,
+   "bmi": 0.0153,
+   "high_cholesterol": 0.0032,
+   "ever_smoked": 0.0012,
+   "sleep_hours": 0.0072,
+   "general_health": 0.0
+  }
+ }
+}

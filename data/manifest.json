@@ -1,0 +1,639 @@
+[
+ {
+  "file": "DEMO_E",
+  "cycle": "2007-2008",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/DEMO_E.xpt",
+  "rows": 10149,
+  "sha256": "02b8e97703d04bc99769c751881bece51ac9ba68cf18a2992a45d3bdfb856147"
+ },
+ {
+  "file": "DIQ_E",
+  "cycle": "2007-2008",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/DIQ_E.xpt",
+  "rows": 9666,
+  "sha256": "fb4d698fbec26bc8a09b2cd0f3019f815114742dd2c37ccac1aaf5e0123394c5"
+ },
+ {
+  "file": "GHB_E",
+  "cycle": "2007-2008",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/GHB_E.xpt",
+  "rows": 6917,
+  "sha256": "4c0311851825e9e0352c58af193c58d8f7a3af613aa5f522893e3c8f83e53a53"
+ },
+ {
+  "file": "GLU_E",
+  "cycle": "2007-2008",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/GLU_E.xpt",
+  "rows": 3315,
+  "sha256": "1b9248c4ef597a900e89e66c302e98bf07ce8978a47a32a7a41d3e31ef188aad"
+ },
+ {
+  "file": "BMX_E",
+  "cycle": "2007-2008",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/BMX_E.xpt",
+  "rows": 9762,
+  "sha256": "b67b50dbd12c9510b49b6348b595b9fd073c422c0c6eac182f90ac57b491a97d"
+ },
+ {
+  "file": "WHQ_E",
+  "cycle": "2007-2008",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/WHQ_E.xpt",
+  "rows": 6546,
+  "sha256": "9ece174b85a073e83f70fb9b2c6273ead33e67b41719362b3e31259b3e7af29a"
+ },
+ {
+  "file": "BPQ_E",
+  "cycle": "2007-2008",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/BPQ_E.xpt",
+  "rows": 6546,
+  "sha256": "b802b5855d48fc230c734083ea1e4d4a9d84e1b36bf5e78fcd725c17d6ce77df"
+ },
+ {
+  "file": "MCQ_E",
+  "cycle": "2007-2008",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/MCQ_E.xpt",
+  "rows": 9666,
+  "sha256": "dfbe11c6b036ec4e79aeba7805833fc4951c74662a9510066c3a93932f6990e6"
+ },
+ {
+  "file": "RHQ_E",
+  "cycle": "2007-2008",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/RHQ_E.xpt",
+  "rows": 3484,
+  "sha256": "62f3a3d58da43c895625edbbb1277473babac12a323b6fdc6f7a05c55153c1ec"
+ },
+ {
+  "file": "PAQ_E",
+  "cycle": "2007-2008",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/PAQ_E.xpt",
+  "rows": 9359,
+  "sha256": "cc4fe3815c0e3602f69db33a3709bf06b7bca38c21d6b2f74d1bb5c98a5ff35a"
+ },
+ {
+  "file": "SLQ_E",
+  "cycle": "2007-2008",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/SLQ_E.xpt",
+  "rows": 6546,
+  "sha256": "07d092371d7611d44c65d94e453920cea54050e574801ab67851c6eb9ef57676"
+ },
+ {
+  "file": "SMQ_E",
+  "cycle": "2007-2008",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/SMQ_E.xpt",
+  "rows": 7145,
+  "sha256": "881865ee05f4b2be0c03c761f00ad8e355f2cc5e7d3be41666edef6f3dca5862"
+ },
+ {
+  "file": "HUQ_E",
+  "cycle": "2007-2008",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/HUQ_E.xpt",
+  "rows": 10149,
+  "sha256": "6280e8f2062b2e8aa717848e4cc5a635dec01b871ef0efff5287fdb126abcc49"
+ },
+ {
+  "file": "DEMO_F",
+  "cycle": "2009-2010",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/DEMO_F.xpt",
+  "rows": 10537,
+  "sha256": "78c4d4a6e5eafa9da3bbb24a90d140fef5d8c0cda932a7ff8ee609288d4fae07"
+ },
+ {
+  "file": "DIQ_F",
+  "cycle": "2009-2010",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/DIQ_F.xpt",
+  "rows": 10109,
+  "sha256": "7e90371cbc98e77a9684eff32ffa0e4ee3e8fc04d97581a8773e19cb9fe901fa"
+ },
+ {
+  "file": "GHB_F",
+  "cycle": "2009-2010",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/GHB_F.xpt",
+  "rows": 7369,
+  "sha256": "98505d8aa707bd06b8b1d488d1ecdf13388bffea6ec1b89929726e7d2b32703b"
+ },
+ {
+  "file": "GLU_F",
+  "cycle": "2009-2010",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/GLU_F.xpt",
+  "rows": 3581,
+  "sha256": "5d9ceb7c8311f0d1eea90f93aecc30615a462cf95c4c52046336a350fcd4f5c1"
+ },
+ {
+  "file": "BMX_F",
+  "cycle": "2009-2010",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/BMX_F.xpt",
+  "rows": 10253,
+  "sha256": "1fa42e07764037674c3f56e1e76f990e10c32245897597de3d731c57b91d869a"
+ },
+ {
+  "file": "WHQ_F",
+  "cycle": "2009-2010",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/WHQ_F.xpt",
+  "rows": 6889,
+  "sha256": "e17a34a116b2c2224f6f1afc84d153ced2c2649bdb23fa3e9d64421cbd962938"
+ },
+ {
+  "file": "BPQ_F",
+  "cycle": "2009-2010",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/BPQ_F.xpt",
+  "rows": 6889,
+  "sha256": "e592c987f07002eb309a63dc7ebf6a7eaa83d740a4fd6ae69af15da40c65a21a"
+ },
+ {
+  "file": "MCQ_F",
+  "cycle": "2009-2010",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/MCQ_F.xpt",
+  "rows": 10109,
+  "sha256": "c2f0f9223c6a9e38e5bf6d26501c4b11d3cfd97b82db46e1c9c266f24761c457"
+ },
+ {
+  "file": "RHQ_F",
+  "cycle": "2009-2010",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/RHQ_F.xpt",
+  "rows": 3745,
+  "sha256": "0f0d739529624064d703357174e308fda3b7dfdaf00068e900fa65518a194642"
+ },
+ {
+  "file": "PAQ_F",
+  "cycle": "2009-2010",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/PAQ_F.xpt",
+  "rows": 9771,
+  "sha256": "02d25e8312a36103ff6ed416dfd597fb109f5a299cc951477337ff8fe694aa84"
+ },
+ {
+  "file": "SLQ_F",
+  "cycle": "2009-2010",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/SLQ_F.xpt",
+  "rows": 6889,
+  "sha256": "c07f49cd77957f71fc22a366fb5866e8528bb35bf71e193e9613e46c015d4e14"
+ },
+ {
+  "file": "SMQ_F",
+  "cycle": "2009-2010",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/SMQ_F.xpt",
+  "rows": 7528,
+  "sha256": "ee85c82ea55046eb7bf491088b5bb9efecbea8aaf66ae8c89123bad23a5f1901"
+ },
+ {
+  "file": "HUQ_F",
+  "cycle": "2009-2010",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/HUQ_F.xpt",
+  "rows": 10537,
+  "sha256": "cd710fb631d5918b3557428811b7f2cb1332c305163ea5563143ac45ff7bd4b2"
+ },
+ {
+  "file": "DEMO_G",
+  "cycle": "2011-2012",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/DEMO_G.xpt",
+  "rows": 9756,
+  "sha256": "eaf0525d1952626885af3e935415a1f66ad62c18698080e7354789c125af252d"
+ },
+ {
+  "file": "DIQ_G",
+  "cycle": "2011-2012",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/DIQ_G.xpt",
+  "rows": 9364,
+  "sha256": "a9d5475e0cd66d6a7bc30230345ed0172a9abcbc0a7a4145a35025c827a52a87"
+ },
+ {
+  "file": "GHB_G",
+  "cycle": "2011-2012",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/GHB_G.xpt",
+  "rows": 6549,
+  "sha256": "8ff7cc95461fdfd47d2c9640b944a2bcd45926a3c0e64c98a09a4cef6c0f88d7"
+ },
+ {
+  "file": "GLU_G",
+  "cycle": "2011-2012",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/GLU_G.xpt",
+  "rows": 3239,
+  "sha256": "e9c3816dbdfc21cd53a23d63c3610d2550662ee41a21df0a5b72c4a16cd1a8fd"
+ },
+ {
+  "file": "BMX_G",
+  "cycle": "2011-2012",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/BMX_G.xpt",
+  "rows": 9338,
+  "sha256": "4814bfc3047ed400b9d43d285f8c3ea7c940ac6489404a9b699579715d158ec3"
+ },
+ {
+  "file": "WHQ_G",
+  "cycle": "2011-2012",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/WHQ_G.xpt",
+  "rows": 6175,
+  "sha256": "b857adfb68312e785266ae2d0ccda96206979e02203adea9c0e95686c1c51ab7"
+ },
+ {
+  "file": "BPQ_G",
+  "cycle": "2011-2012",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/BPQ_G.xpt",
+  "rows": 6175,
+  "sha256": "39c5a0ee1d76e6f3df867c0057986a21f4a028038002c43214c5af8bdec83cae"
+ },
+ {
+  "file": "MCQ_G",
+  "cycle": "2011-2012",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/MCQ_G.xpt",
+  "rows": 9364,
+  "sha256": "7538eb86c72b81fd5e76b56120fcb068ed38149d44650e9e750670ad58658d52"
+ },
+ {
+  "file": "RHQ_G",
+  "cycle": "2011-2012",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/RHQ_G.xpt",
+  "rows": 3298,
+  "sha256": "2433723ab21c589d51a41811bde25723726c9e928f312505c4ffb06fa81281e0"
+ },
+ {
+  "file": "PAQ_G",
+  "cycle": "2011-2012",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/PAQ_G.xpt",
+  "rows": 9107,
+  "sha256": "6b56874f6c3af191aebcb10316c028bc1ae1d4f89d0aafc00cc080c9f533b32a"
+ },
+ {
+  "file": "SLQ_G",
+  "cycle": "2011-2012",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/SLQ_G.xpt",
+  "rows": 6175,
+  "sha256": "11cc76894cf468f64b7f6f58b44852f2ce600d103ee154d8ca40e2ad7579b815"
+ },
+ {
+  "file": "SMQ_G",
+  "cycle": "2011-2012",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/SMQ_G.xpt",
+  "rows": 6790,
+  "sha256": "69f2375f036a815082b1e97110e79c505b91e0985c61696f8eaacf94828115dc"
+ },
+ {
+  "file": "HUQ_G",
+  "cycle": "2011-2012",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/HUQ_G.xpt",
+  "rows": 9756,
+  "sha256": "b9ef438747fdc746185a2eb0bec9e63e36212efdc774f2c8bec7f680a60ee924"
+ },
+ {
+  "file": "DEMO_H",
+  "cycle": "2013-2014",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/DEMO_H.xpt",
+  "rows": 10175,
+  "sha256": "f8f0cbb3085a323d4cde22349b164878fea1e64dbc404e65b5815c7816b547d7"
+ },
+ {
+  "file": "DIQ_H",
+  "cycle": "2013-2014",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/DIQ_H.xpt",
+  "rows": 9770,
+  "sha256": "c74c7ccef65e6997dfac1db1e73bc3f63dec67c70b2e322ffc14f14ce27429a9"
+ },
+ {
+  "file": "GHB_H",
+  "cycle": "2013-2014",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/GHB_H.xpt",
+  "rows": 6979,
+  "sha256": "0695894ad55ac96f315a8415401977b0856c402d16762115b534bcd5dfeae89e"
+ },
+ {
+  "file": "GLU_H",
+  "cycle": "2013-2014",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/GLU_H.xpt",
+  "rows": 3329,
+  "sha256": "8aa3a41a8135eea6ad761bf7711ec18b29698d76aca3ae8fe487ef89ec9631da"
+ },
+ {
+  "file": "BMX_H",
+  "cycle": "2013-2014",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/BMX_H.xpt",
+  "rows": 9813,
+  "sha256": "fd5e9fc6e6aab0a4aee6e699f51497bbc9b62101f7f43aee924c473e38fd9442"
+ },
+ {
+  "file": "WHQ_H",
+  "cycle": "2013-2014",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/WHQ_H.xpt",
+  "rows": 6464,
+  "sha256": "382b46fbd46ac9a0282a15aa2e8c978a8ee594a96eb50b29fede424b593f7cc1"
+ },
+ {
+  "file": "BPQ_H",
+  "cycle": "2013-2014",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/BPQ_H.xpt",
+  "rows": 6464,
+  "sha256": "aa6ddeab80c73b074ccfd04ad010da404ecb91c048476a194594ce9552d03d49"
+ },
+ {
+  "file": "MCQ_H",
+  "cycle": "2013-2014",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/MCQ_H.xpt",
+  "rows": 9770,
+  "sha256": "5c83210e6e1fe929282621322ed0f94d95cdb0a37ccaff36f703ab0b2e7b9dc6"
+ },
+ {
+  "file": "RHQ_H",
+  "cycle": "2013-2014",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/RHQ_H.xpt",
+  "rows": 3618,
+  "sha256": "d8f2f2a8bacf3e8d260094ed5a4f974af05cd51865c2fffa1275d325ad46063d"
+ },
+ {
+  "file": "PAQ_H",
+  "cycle": "2013-2014",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/PAQ_H.xpt",
+  "rows": 9484,
+  "sha256": "fa35acbb489594e8e55350f7402a12b5a607805c28ec16246929d33237bd3269"
+ },
+ {
+  "file": "SLQ_H",
+  "cycle": "2013-2014",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/SLQ_H.xpt",
+  "rows": 6464,
+  "sha256": "2c69a2b2187eaeb035f249e2d492c4cce04de7fcc1d2802f3f677eb07f1ad6cc"
+ },
+ {
+  "file": "SMQ_H",
+  "cycle": "2013-2014",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/SMQ_H.xpt",
+  "rows": 7168,
+  "sha256": "86d74bb8842ce6d60350944417cbd3e9ee39dd5a9fa1bda33426f276b673861f"
+ },
+ {
+  "file": "HUQ_H",
+  "cycle": "2013-2014",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/HUQ_H.xpt",
+  "rows": 10175,
+  "sha256": "a35e8ca0c5b7ca6a86a8d787cbd0c3132a10ef5f66b8b432c57885f7bbaa04dd"
+ },
+ {
+  "file": "DEMO_I",
+  "cycle": "2015-2016",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/DEMO_I.xpt",
+  "rows": 9971,
+  "sha256": "c9297c6c37ae8f78f29be9568fa2a03cf3b112616a39afee04030fc775a66a0d"
+ },
+ {
+  "file": "DIQ_I",
+  "cycle": "2015-2016",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/DIQ_I.xpt",
+  "rows": 9575,
+  "sha256": "e87587479b29f175b63eee5dd40d582837e3e3fe2665503012085eefdb978e0d"
+ },
+ {
+  "file": "GHB_I",
+  "cycle": "2015-2016",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/GHB_I.xpt",
+  "rows": 6744,
+  "sha256": "e4bc626cd12f6057c7806aef4f85874c9bf1407a7480d6621a4af142260addd2"
+ },
+ {
+  "file": "GLU_I",
+  "cycle": "2015-2016",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/GLU_I.xpt",
+  "rows": 3191,
+  "sha256": "3a52f14346060819c79faa8d646c1dfc33d5a85c1df13d23e10aa4fff0d1bb87"
+ },
+ {
+  "file": "BMX_I",
+  "cycle": "2015-2016",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/BMX_I.xpt",
+  "rows": 9544,
+  "sha256": "d31da84e14212b4e58e8340598a5b8e2144fac83333563e966eb1b332e4141d6"
+ },
+ {
+  "file": "WHQ_I",
+  "cycle": "2015-2016",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/WHQ_I.xpt",
+  "rows": 6327,
+  "sha256": "83a004cc6044936ffe3d192ded94e540e3133caa5e6605b95372bdb43bb6647a"
+ },
+ {
+  "file": "BPQ_I",
+  "cycle": "2015-2016",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/BPQ_I.xpt",
+  "rows": 6327,
+  "sha256": "7f7e51cd0497eb648f64eaafaf7ed07825d617c32b2cd6853ed249fce1143a38"
+ },
+ {
+  "file": "MCQ_I",
+  "cycle": "2015-2016",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/MCQ_I.xpt",
+  "rows": 9575,
+  "sha256": "8b2bd62f5bcd5820d6aac380e4bad233d22ecab42fcf4a3a9a023ffc6b9f4002"
+ },
+ {
+  "file": "RHQ_I",
+  "cycle": "2015-2016",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/RHQ_I.xpt",
+  "rows": 3471,
+  "sha256": "471c93fc2d27f8e9aad1a5a2ed235f43b02973cbc88fd2d0b058b2ee40ee317c"
+ },
+ {
+  "file": "PAQ_I",
+  "cycle": "2015-2016",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.xpt",
+  "rows": 9255,
+  "sha256": "c508dc563a907b2fcd05048f37008197257a3e1c6eb64563623c60459c1afc9d"
+ },
+ {
+  "file": "SLQ_I",
+  "cycle": "2015-2016",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/SLQ_I.xpt",
+  "rows": 6327,
+  "sha256": "42dc4ce269704791223954e8513d91bd9b1da4cca89224b3ba87f043a9fa736a"
+ },
+ {
+  "file": "SMQ_I",
+  "cycle": "2015-2016",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/SMQ_I.xpt",
+  "rows": 7001,
+  "sha256": "529ce1c407e99dce937ca75d14c8c630e0c9c30a4a9a851760cd2884bbb28fe0"
+ },
+ {
+  "file": "HUQ_I",
+  "cycle": "2015-2016",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/HUQ_I.xpt",
+  "rows": 9971,
+  "sha256": "583c2a8ff7268900871e04e8c381c17f1fd64b3f549c9f27a198720f653500b0"
+ },
+ {
+  "file": "P_DEMO",
+  "cycle": "2017-2020",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_DEMO.xpt",
+  "rows": 15560,
+  "sha256": "2e46c6c26bf77cd8989f64011ace12cbf42c0f3e03414eb59acc5328c8f87913"
+ },
+ {
+  "file": "P_DIQ",
+  "cycle": "2017-2020",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_DIQ.xpt",
+  "rows": 14986,
+  "sha256": "79153f799fc2171792771c4aa250029c62807f14915f1f81405b03233b1e5ae3"
+ },
+ {
+  "file": "P_GHB",
+  "cycle": "2017-2020",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_GHB.xpt",
+  "rows": 10409,
+  "sha256": "dac9e423f56041c2ec46486cb16be16d3347e0a81a575985882ffad5a60e1195"
+ },
+ {
+  "file": "P_GLU",
+  "cycle": "2017-2020",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_GLU.xpt",
+  "rows": 5090,
+  "sha256": "91b83c46fb4707c431838159135e93693a0572bce54074f5a890f0ee104732b3"
+ },
+ {
+  "file": "P_BMX",
+  "cycle": "2017-2020",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_BMX.xpt",
+  "rows": 14300,
+  "sha256": "7038d0da3169420a4a3cbaec09ac586a701b38e1c7b925431b60e13ac24fed66"
+ },
+ {
+  "file": "P_WHQ",
+  "cycle": "2017-2020",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_WHQ.xpt",
+  "rows": 10195,
+  "sha256": "aa7085172b874231faa710b1d611c38e4c9bcae4a4bd21cfc428b787f5ea51dd"
+ },
+ {
+  "file": "P_BPQ",
+  "cycle": "2017-2020",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_BPQ.xpt",
+  "rows": 10195,
+  "sha256": "88af3557dd185cee2533c94c5302b361e89a54eb50754704f35d4e8120868c02"
+ },
+ {
+  "file": "P_MCQ",
+  "cycle": "2017-2020",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_MCQ.xpt",
+  "rows": 14986,
+  "sha256": "1de8e4e184ed375fddc053dbb5b82db13ee55e4d4d0ae12da9e407537230125c"
+ },
+ {
+  "file": "P_RHQ",
+  "cycle": "2017-2020",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_RHQ.xpt",
+  "rows": 5314,
+  "sha256": "1344cd314b9144d88ae2cdb0aaacf09fa29a996ac00ad3e7c861c3d64b7bb116"
+ },
+ {
+  "file": "P_PAQ",
+  "cycle": "2017-2020",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_PAQ.xpt",
+  "rows": 9693,
+  "sha256": "d0e13cebf96181949e983ab58d14c58689e801e8711d366d2b5daab3c7b9ee65"
+ },
+ {
+  "file": "P_SLQ",
+  "cycle": "2017-2020",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_SLQ.xpt",
+  "rows": 10195,
+  "sha256": "6eb2495efaefddbebe9b39cf2f1fe8d8ce904d80addc1c5da62540921461ae2b"
+ },
+ {
+  "file": "P_SMQ",
+  "cycle": "2017-2020",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_SMQ.xpt",
+  "rows": 11137,
+  "sha256": "29b7f6c59ab570c042c866312f0eb4329009e85fadbda6f9427a8bf31ecb3a3f"
+ },
+ {
+  "file": "P_HUQ",
+  "cycle": "2017-2020",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_HUQ.xpt",
+  "rows": 15560,
+  "sha256": "ce461efd357dd4d2eb347da89c00efd70894219aacd1d88d4a094b1f9554a7e3"
+ },
+ {
+  "file": "DEMO_L",
+  "cycle": "2021-2023",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/DEMO_L.xpt",
+  "rows": 11933,
+  "sha256": "ca4374a158b493b8b0163e1388da21d57a18d1b9cecff2aa4e2fa2bec494fe23"
+ },
+ {
+  "file": "DIQ_L",
+  "cycle": "2021-2023",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/DIQ_L.xpt",
+  "rows": 11744,
+  "sha256": "9535a023673ae869afae19d842d8679e06f6a464606ac15900686b41ef05090f"
+ },
+ {
+  "file": "GHB_L",
+  "cycle": "2021-2023",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/GHB_L.xpt",
+  "rows": 7199,
+  "sha256": "67aee0353160e2392dc0a33bece99b90764a630c76d82415ac4639105ad9dd03"
+ },
+ {
+  "file": "GLU_L",
+  "cycle": "2021-2023",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/GLU_L.xpt",
+  "rows": 3996,
+  "sha256": "70f773ab37e3d8485341f32137e280e05b9279e5fe9b6f0362e4052d8fe9a201"
+ },
+ {
+  "file": "BMX_L",
+  "cycle": "2021-2023",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/BMX_L.xpt",
+  "rows": 8860,
+  "sha256": "44440c416d9ad709e8b1708a5975378ab4d5b18edc39eb5015c2ae7186500170"
+ },
+ {
+  "file": "WHQ_L",
+  "cycle": "2021-2023",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/WHQ_L.xpt",
+  "rows": 8501,
+  "sha256": "542b065f282d69cc02b66007f94ca84893aba76a42118164ac2f5da6084bf8ae"
+ },
+ {
+  "file": "BPQ_L",
+  "cycle": "2021-2023",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/BPQ_L.xpt",
+  "rows": 8501,
+  "sha256": "0acde3af0526c375942fe0735e3bf69a0422bcbc606f98a478209d2f47baa4b5"
+ },
+ {
+  "file": "MCQ_L",
+  "cycle": "2021-2023",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/MCQ_L.xpt",
+  "rows": 11744,
+  "sha256": "0889bb3eaa5adedf1a11c4af2d4776fc4c4c3cfdeea24fcedb77c4636b478f61"
+ },
+ {
+  "file": "RHQ_L",
+  "cycle": "2021-2023",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/RHQ_L.xpt",
+  "rows": 3917,
+  "sha256": "ed406dacc243094f1806a6a7de6d05b8a9830e9785daf1df16c28695dc197193"
+ },
+ {
+  "file": "PAQ_L",
+  "cycle": "2021-2023",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/PAQ_L.xpt",
+  "rows": 8153,
+  "sha256": "de34acfed4523f10f52bea06e64ed33c8db973cb38d3539eeceb2b68039248c8"
+ },
+ {
+  "file": "SLQ_L",
+  "cycle": "2021-2023",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/SLQ_L.xpt",
+  "rows": 8501,
+  "sha256": "918c3258b2f466ac1cae55ea45330c736dbdc573ee4dc72306e3d2b222764741"
+ },
+ {
+  "file": "SMQ_L",
+  "cycle": "2021-2023",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/SMQ_L.xpt",
+  "rows": 9015,
+  "sha256": "abbefebfa5585b1e19c079fa14be20c113a4649318070197214b258d05b93c50"
+ },
+ {
+  "file": "HUQ_L",
+  "cycle": "2021-2023",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/HUQ_L.xpt",
+  "rows": 11933,
+  "sha256": "55af27d92bfb1397a2a8b68a380a456ef4bd0d9c947cd2d8c2ef5a46863c61f4"
+ }
+]
