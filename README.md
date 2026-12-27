@@ -1,6 +1,6 @@
 # Could you have diabetes and not know it?
 
-**A calibrated risk model for undiagnosed diabetes, tested against the quiz doctors already use.**
+**A calibrated risk model for undiagnosed diabetes, tested against the quiz doctors already use.** [Take the quiz](https://kush3360-ui-undiagnosed-diabetes-risk-appstreamlit-app-a8wmys.streamlit.app/)
 
 About 1 in 20 US adults who have never been told they have diabetes meet the blood-test cutoff for it. I trained a model on simple quiz answers from the CDC's NHANES survey (2007–2016), then tested it once on people surveyed later (2017–March 2020).
 

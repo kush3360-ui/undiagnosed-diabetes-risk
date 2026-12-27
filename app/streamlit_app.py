@@ -60,8 +60,8 @@ if go:
     left, right = st.columns(2)
     left.metric("Estimated chance of undiagnosed diabetes", "Under 1%" if p < 0.01 else f"{p:.0%}")
     right.metric("ADA risk test score", f"{score} of 10", help="The American Diabetes Association counts 5 or higher as increased risk.")
-    n = max(1, round(p * 100))
-    st.write(f"Out of 100 people with answers like yours, about **{n}** would have diabetes without knowing it. "
+    n = "fewer than 1" if p < 0.01 else f"about {round(p * 100)}"
+    st.write(f"Out of 100 people with answers like yours, **{n}** would have diabetes without knowing it. "
              f"The average for adults who were never told is about {avg * 100:.0f} in 100.")
     if p >= bundle["cutoff"] or score >= cfg.QUIZ_CUTOFF:
         st.warning("This is in the range where a blood test is worth asking a doctor about. An A1C test is a simple blood draw.")
